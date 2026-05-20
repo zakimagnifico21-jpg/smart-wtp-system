@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SMART CHEMICAL MONITORING SYSTEM</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+
+    <h1>SMART CHEMICAL MONITORING & LOGISTIC SYSTEM</h1>
+
+    <h2>WTP PKS 2 - PT DAN</h2>
+
+    <p>
+      Monitoring Chemical • Forecasting • Inventory Control • Reorder Planning • Water Quality Analysis
+    </p>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- INPUT ANALISIS AIR -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>INPUT ANALISIS AIR LABORATORIUM</h2>
+
+    <div class="grid2">
+
+      <div class="card">
+        <label>Nama Operator Lab</label>
+        <input type="text" id="labOperator">
+      </div>
+
+      <div class="card">
+        <label>Tanggal & Jam Analisa</label>
+        <input type="datetime-local" id="labDateTime">
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>R WATER</h3>
+
+      <div class="grid4">
+        <div class="card">
+          <label>pH</label>
+          <input type="number" id="rwaterPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="rwaterEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="rwaterTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Turbidity</label>
+          <input type="number" id="rwaterTurbidity" step="0.01">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>WATER BASIN</h3>
+
+      <div class="grid4">
+
+        <div class="card">
+          <label>pH</label>
+          <input type="number" id="basinPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="basinEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="basinTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Turbidity</label>
+          <input type="number" id="basinTurbidity" step="0.01">
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>CLARIFIER</h3>
+
+      <div class="grid4">
+
+        <div class="card">
+          <label>pH</label>
+          <input type="number" id="clarifierPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="clarifierEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="clarifierTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Turbidity</label>
+          <input type="number" id="clarifierTurbidity" step="0.01">
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>SANDFILTER</h3>
+
+      <div class="grid4">
+
+        <div class="card">
+          <label>pH</label>
+          <input type="number" id="sandPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="sandEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="sandTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Turbidity</label>
+          <input type="number" id="sandTurbidity" step="0.01">
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>KATION</h3>
+
+      <div class="grid4">
+
+        <div class="card">
+          <label>pH (&lt;5.0)</label>
+          <input type="number" id="kationPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="kationEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="kationTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Silica</label>
+          <input type="number" id="kationSilica" step="0.01">
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="water-section">
+
+      <h3>ANION</h3>
+
+      <div class="grid4">
+
+        <div class="card">
+          <label>pH (7-9)</label>
+          <input type="number" id="anionPh" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>EC</label>
+          <input type="number" id="anionEc" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>TDS</label>
+          <input type="number" id="anionTds" step="0.01">
+        </div>
+
+        <div class="card">
+          <label>Silica</label>
+          <input type="number" id="anionSilica" step="0.01">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ===================================================== -->
+<!-- BOILER -->
+<!-- ===================================================== -->
+
+<div class="water-section">
+
+  <h3>BOILER 1</h3>
+
+  <div class="grid4">
+
+    <div class="card">
+      <label>pH (10.0-11.0)</label>
+      <input type="number" id="boiler1Ph" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>EC (&lt;1000)</label>
+      <input type="number" id="boiler1Ec" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>TDS (&lt;500)</label>
+      <input type="number" id="boiler1Tds" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>Silica</label>
+      <input type="number" id="boiler1Silica" step="0.01">
+    </div>
+
+  </div>
+
+</div>
+
+<div class="water-section">
+
+  <h3>BOILER 2</h3>
+
+  <div class="grid4">
+
+    <div class="card">
+      <label>pH (10.0-11.0)</label>
+      <input type="number" id="boiler2Ph" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>EC (&lt;1000)</label>
+      <input type="number" id="boiler2Ec" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>TDS (&lt;500)</label>
+      <input type="number" id="boiler2Tds" step="0.01">
+    </div>
+
+    <div class="card">
+      <label>Silica</label>
+      <input type="number" id="boiler2Silica" step="0.01">
+    </div>
+
+  </div>
+
+</div>
+
+    <button onclick="analyzeWater()">
+      ANALISIS AIR
+    </button>
+
+    <div class="recommendation" id="waterRecommendation">
+      Hasil analisis air 
+    </div>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- INPUT PEMAKAIAN -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>INPUT PEMAKAIAN CHEMICAL</h2>
+
+    <div class="grid2">
+
+      <div class="card">
+
+        <label>Nama Operator WTP</label>
+        <input type="text" id="operatorWTP">
+
+      </div>
+
+      <div class="card">
+
+        <label>Tanggal & Jam</label>
+        <input type="datetime-local" id="tanggalWTP">
+
+      </div>
+
+    </div>
+
+    <div class="grid3">
+
+      <div class="card">
+
+        <h3>ALUM</h3>
+
+        <label>Pemakaian (KG)</label>
+        <input type="number" id="alumUsage">
+
+      </div>
+
+      <div class="card">
+
+        <h3>SODA ASH</h3>
+
+        <label>Pemakaian (KG)</label>
+        <input type="number" id="sodaUsage">
+
+      </div>
+
+      <div class="card">
+
+        <h3>CAUSTIC SODA</h3>
+
+        <label>Pemakaian (KG)</label>
+        <input type="number" id="causticUsage">
+
+      </div>
+
+    </div>
+
+    <button onclick="submitUsage()">
+      SUBMIT PEMAKAIAN
+    </button>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- INPUT GUDANG -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>INPUT GUDANG & OUTSTANDING</h2>
+
+    <div class="grid3">
+
+      <div class="card">
+        <h3>ALUM</h3>
+        <label>Outstanding PO (KG)</label>
+        <input type="number" id="alumOutstanding" value="5050">
+      </div>
+
+      <div class="card">
+        <h3>SODA ASH</h3>
+        <label>Outstanding PO (KG)</label>
+        <input type="number" id="sodaOutstanding" value="0">
+      </div>
+
+      <div class="card">
+        <h3>CAUSTIC SODA</h3>
+        <label>Outstanding PO (KG)</label>
+        <input type="number" id="causticOutstanding" value="0">
+      </div>
+
+    </div>
+
+    <button onclick="updateOutstanding()">
+      UPDATE OUTSTANDING
+    </button>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- STOCK -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>MONITORING STOCK CHEMICAL</h2>
+
+    <div class="table-wrapper">
+
+      <table>
+
+        <tr>
+          <th>CHEMICAL</th>
+          <th>STOCK AKTUAL</th>
+          <th>OUTSTANDING</th>
+          <th>PROJECTED STOCK</th>
+          <th>SAFETY STOCK</th>
+          <th>CRITICAL STOCK</th>
+          <th>STATUS</th>
+        </tr>
+
+        <tr>
+          <td>ALUM</td>
+          <td id="alumStock">4950</td>
+          <td id="alumOutstandingView">5050</td>
+          <td id="alumProjected">10000</td>
+          <td>18000</td>
+          <td>13500</td>
+          <td id="alumStatus">-</td>
+        </tr>
+
+        <tr>
+          <td>SODA ASH</td>
+          <td id="sodaStock">12000</td>
+          <td id="sodaOutstandingView">0</td>
+          <td id="sodaProjected">12000</td>
+          <td>18000</td>
+          <td>13500</td>
+          <td id="sodaStatus">-</td>
+        </tr>
+
+        <tr>
+          <td>CAUSTIC SODA</td>
+          <td id="causticStock">7500</td>
+          <td id="causticOutstandingView">0</td>
+          <td id="causticProjected">7500</td>
+          <td>12000</td>
+          <td>8000</td>
+          <td id="causticStatus">-</td>
+        </tr>
+
+      </table>
+
+    </div>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- ANALISIS LOGISTIK -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>ANALISIS LOGISTIK CHEMICAL</h2>
+
+    <div class="grid4">
+
+      <div class="card info-card">
+        <h3>Average Daily Usage</h3>
+        <p id="aduResult">-</p>
+      </div>
+
+      <div class="card info-card">
+        <h3>Prediksi Stock Habis</h3>
+        <p id="predictResult">-</p>
+      </div>
+
+      <div class="card info-card">
+        <h3>Forecast Bulan Depan</h3>
+        <p id="forecastResult">-</p>
+      </div>
+
+      <div class="card info-card">
+        <h3>Rekomendasi Order</h3>
+        <p id="orderResult">-</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- LOG -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>LOG PEMAKAIAN CHEMICAL</h2>
+
+    <div class="table-wrapper">
+
+      <table id="usageTable">
+
+        <tr>
+          <th>WAKTU</th>
+          <th>OPERATOR</th>
+          <th>ALUM</th>
+          <th>SODA</th>
+          <th>CAUSTIC</th>
+        </tr>
+
+      </table>
+
+    </div>
+
+    <button onclick="downloadExcel()">
+      DOWNLOAD LOG EXCEL
+    </button>
+
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- CHART -->
+  <!-- ===================================================== -->
+
+  <div class="section">
+
+    <h2>TIME SERIES PEMAKAIAN CHEMICAL</h2>
+
+    <canvas id="dailyChart"></canvas>
+
+  </div>
+
+<!-- ===================================================== -->
+<!-- MONTHLY BAR CHART -->
+<!-- ===================================================== -->
+
+<div class="section">
+
+  <h2>GRAFIK PEMAKAIAN BULANAN CHEMICAL</h2>
+
+  <canvas id="monthlyChart"></canvas>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

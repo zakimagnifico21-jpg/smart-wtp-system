@@ -1,0 +1,161 @@
+body{
+  margin:0;
+  padding:20px;
+  font-family:Arial;
+  background:#eef5ff;
+}
+
+.container{
+  max-width:1700px;
+  margin:auto;
+}
+
+.header{
+  background:linear-gradient(135deg,#003566,#00509d);
+  color:white;
+  text-align:center;
+  padding:40px;
+  border-radius:20px;
+  margin-bottom:25px;
+}
+
+.header h1{
+  margin:0;
+  font-size:38px;
+}
+
+.section{
+  background:white;
+  margin-top:25px;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.grid2{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+.grid3{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.grid4{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#f7fbff;
+  border:1px solid #d8e7ff;
+  padding:20px;
+  border-radius:15px;
+}
+
+.card h3{
+  margin-top:0;
+  color:#00509d;
+}
+
+label{
+  font-weight:bold;
+  color:#003566;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #b8d4ff;
+  margin-top:8px;
+  margin-bottom:10px;
+  box-sizing:border-box;
+}
+
+button{
+  background:#00509d;
+  color:white;
+  border:none;
+  padding:14px 25px;
+  border-radius:12px;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:bold;
+  margin-top:15px;
+}
+
+button:hover{
+  background:#003566;
+}
+
+.table-wrapper{
+  overflow-x:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+table,th,td{
+  border:1px solid #d6e6ff;
+}
+
+th{
+  background:#00509d;
+  color:white;
+  padding:12px;
+}
+
+td{
+  padding:10px;
+  text-align:center;
+}
+
+canvas{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+}
+
+.recommendation{
+  background:#edf6ff;
+  border-left:6px solid #00509d;
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+  line-height:1.8;
+}
+
+.status-aman{
+  color:green;
+  font-weight:bold;
+}
+
+.status-warning{
+  color:orange;
+  font-weight:bold;
+}
+
+.status-critical{
+  color:red;
+  font-weight:bold;
+}
+
+.info-card{
+  text-align:center;
+}
+
+.info-card p{
+  font-weight:bold;
+  line-height:1.8;
+}
+
+.water-section{
+  margin-top:25px;
+}
